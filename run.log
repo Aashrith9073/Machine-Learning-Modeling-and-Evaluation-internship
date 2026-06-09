@@ -1,0 +1,54 @@
+2026-06-08T14:03:10 | INFO     | ============================================================
+2026-06-08T14:03:10 | INFO     | MLOps Pipeline Job STARTED
+2026-06-08T14:03:10 | INFO     | Input:   data.csv
+2026-06-08T14:03:10 | INFO     | Config:  config.yaml
+2026-06-08T14:03:10 | INFO     | Output:  metrics.json
+2026-06-08T14:03:10 | INFO     | Log:     run.log
+2026-06-08T14:03:10 | INFO     | ============================================================
+2026-06-08T14:03:10 | INFO     | Step 1/4 â€” Loading and validating config ...
+2026-06-08T14:03:10 | INFO     | Config loaded â€” seed=42, window=5, version=v1
+2026-06-08T14:03:10 | INFO     | Random seed set: numpy.random.seed(42)
+2026-06-08T14:03:10 | INFO     | Step 2/4 â€” Loading and validating dataset ...
+2026-06-08T14:03:10 | INFO     | Dataset loaded â€” 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-06-08T14:03:10 | INFO     | Step 3/4 â€” Computing rolling mean ...
+2026-06-08T14:03:10 | INFO     | Rolling mean computed (window=5) â€” 4 leading NaN rows excluded from signal
+2026-06-08T14:03:10 | INFO     | Step 4/4 â€” Generating signals and computing metrics ...
+2026-06-08T14:03:10 | INFO     | Signal generated â€” valid rows: 9996, signal=1 count: 4989, signal=0 count: 5007
+2026-06-08T14:03:10 | INFO     | ------------------------------------------------------------
+2026-06-08T14:03:10 | INFO     | METRICS SUMMARY:
+2026-06-08T14:03:10 | INFO     |   rows_processed : 10000
+2026-06-08T14:03:10 | INFO     |   valid_rows     : 9996
+2026-06-08T14:03:10 | INFO     |   signal_rate    : 0.4991
+2026-06-08T14:03:10 | INFO     |   latency_ms     : 53
+2026-06-08T14:03:10 | INFO     |   seed           : 42
+2026-06-08T14:03:10 | INFO     |   status         : success
+2026-06-08T14:03:10 | INFO     | ------------------------------------------------------------
+2026-06-08T14:03:10 | INFO     | MLOps Pipeline Job COMPLETED â€” status: success
+2026-06-08T14:03:10 | INFO     | ============================================================
+2026-06-08T21:18:51 | INFO     | ============================================================
+2026-06-08T21:18:51 | INFO     | MLOps Pipeline Job STARTED
+2026-06-08T21:18:51 | INFO     | Input:   data.csv
+2026-06-08T21:18:51 | INFO     | Config:  config.yaml
+2026-06-08T21:18:51 | INFO     | Output:  metrics.json
+2026-06-08T21:18:51 | INFO     | Log:     run.log
+2026-06-08T21:18:51 | INFO     | ============================================================
+2026-06-08T21:18:51 | INFO     | Step 1/4 — Loading and validating config ...
+2026-06-08T21:18:51 | INFO     | Config loaded — seed=42, window=5, version=v1
+2026-06-08T21:18:51 | INFO     | Random seed set: numpy.random.seed(42)
+2026-06-08T21:18:51 | INFO     | Step 2/4 — Loading and validating dataset ...
+2026-06-08T21:18:51 | INFO     | Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-06-08T21:18:51 | INFO     | Step 3/4 — Computing rolling mean ...
+2026-06-08T21:18:51 | INFO     | Rolling mean computed (window=5) — 4 leading NaN rows excluded from signal
+2026-06-08T21:18:51 | INFO     | Step 4/4 — Generating signals and computing metrics ...
+2026-06-08T21:18:51 | INFO     | Signal generated — valid rows: 9996, signal=1 count: 4989, signal=0 count: 5007
+2026-06-08T21:18:51 | INFO     | ------------------------------------------------------------
+2026-06-08T21:18:51 | INFO     | METRICS SUMMARY:
+2026-06-08T21:18:51 | INFO     |   rows_processed : 10000
+2026-06-08T21:18:51 | INFO     |   valid_rows     : 9996
+2026-06-08T21:18:51 | INFO     |   signal_rate    : 0.4991
+2026-06-08T21:18:51 | INFO     |   latency_ms     : 32
+2026-06-08T21:18:51 | INFO     |   seed           : 42
+2026-06-08T21:18:51 | INFO     |   status         : success
+2026-06-08T21:18:51 | INFO     | ------------------------------------------------------------
+2026-06-08T21:18:51 | INFO     | MLOps Pipeline Job COMPLETED — status: success
+2026-06-08T21:18:51 | INFO     | ============================================================

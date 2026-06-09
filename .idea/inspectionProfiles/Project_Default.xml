@@ -1,0 +1,33 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="fastapi" />
+          <option value="uvicorn" />
+          <option value="python-multipart" />
+          <option value="sqlalchemy" />
+          <option value="alembic" />
+          <option value="litellm" />
+          <option value="google-cloud-aiplatform" />
+          <option value="cohere" />
+          <option value="twilio" />
+          <option value="sendgrid" />
+          <option value="requests" />
+          <option value="beautifulsoup4" />
+          <option value="lxml" />
+          <option value="pydantic-settings" />
+          <option value="Jinja2" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyPep8NamingInspection" enabled="true" level="WEAK WARNING" enabled_by_default="true">
+      <option name="ignoredErrors">
+        <list>
+          <option value="N806" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
